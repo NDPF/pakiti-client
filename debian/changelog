@@ -5,6 +5,12 @@ pakiti (3.0.4) stable; urgency=medium
 
  -- Jakub Havrila <havrila@cesnet.cz>  Fri, 06 Oct 2023 11:09:43 +0200
 
+pakiti (3.0.3) stable; urgency=medium
+
+  * Include service files to run once on boot
+
+ -- Dennis van Dok <dennisvd@nikhef.nl>  Fri, 22 Feb 2019 17:09:46 +0100
+
 pakiti (3.0.2) stable; urgency=medium
 
   * Support for installations with multiple package managers
