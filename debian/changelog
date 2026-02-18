@@ -1,0 +1,30 @@
+pakiti (3.0.4-1) UNRELEASED; urgency=medium
+
+  * Renumber to make this not a native package
+
+ -- Dennis van Dok <dennisvd@nikhef.nl>  Tue, 13 May 2025 13:39:11 +0200
+
+pakiti (3.0.4) stable; urgency=medium
+
+  * Added LWP module workaround 
+  * Added cpu model name into reporting
+
+ -- Jakub Havrila <havrila@cesnet.cz>  Fri, 06 Oct 2023 11:09:43 +0200
+
+pakiti (3.0.3) stable; urgency=medium
+
+  * Include service files to run once on boot
+
+ -- Dennis van Dok <dennisvd@nikhef.nl>  Fri, 22 Feb 2019 17:09:46 +0100
+
+pakiti (3.0.2) stable; urgency=medium
+
+  * Support for installations with multiple package managers
+  * The communication protocol extended by utilizing the URL query string
+    to pass auxiliary information to the server
+  * Support of Devuan and FreeBSD systems
+  * Added --mode option to specify how the server should process the report
+  * Added --no-protocol-version and --debug options
+  * Various fixes and improvements
+
+ -- Daniel Kouril <kouril@ics.muni.cz>  Fri, 08 Sep 2017 17:57:46 +0200
